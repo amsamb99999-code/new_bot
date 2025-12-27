@@ -1,0 +1,7 @@
+python-binance==1.0.19
+requests==2.31.0
+pandas==2.1.4
+pandas-ta==0.3.14b0
+python-dotenv==1.0.0
+flask==3.0.0
+
